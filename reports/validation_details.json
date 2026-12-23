@@ -1,0 +1,1892 @@
+[
+{
+"id": "4452027692",
+"resolution": 0.2,
+"vrai": 7.9,
+"predit": 6.8,
+"confiance": 28.06,
+"erreur_position_m": 2.4,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027693",
+"resolution": 0.2,
+"vrai": 18.1,
+"predit": 21.7,
+"confiance": 23.13,
+"erreur_position_m": 4.0,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027694",
+"resolution": 0.2,
+"vrai": 6.4,
+"predit": 4.8,
+"confiance": 25.95,
+"erreur_position_m": 3.8,
+"modele": "V100-2.0MW"
+},
+{
+"id": "5389703975",
+"resolution": 0.2,
+"vrai": 72.5,
+"predit": 74.7,
+"confiance": 28.81,
+"erreur_position_m": 4.3,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703980",
+"resolution": 0.2,
+"vrai": 81.0,
+"predit": 82.9,
+"confiance": 27.37,
+"erreur_position_m": 3.7,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703979",
+"resolution": 0.2,
+"vrai": 81.9,
+"predit": 79.1,
+"confiance": 11.81,
+"erreur_position_m": 5.3,
+"modele": "V90-2.0MW"
+},
+{
+"id": "1958525189",
+"resolution": 0.2,
+"vrai": 53.3,
+"predit": 52.6,
+"confiance": 27.5,
+"erreur_position_m": 1.2,
+"modele": "MM92"
+},
+{
+"id": "1958524959",
+"resolution": 0.2,
+"vrai": 64.3,
+"predit": 64.9,
+"confiance": 34.11,
+"erreur_position_m": 1.5,
+"modele": "MM92"
+},
+{
+"id": "5389703505",
+"resolution": 0.2,
+"vrai": 34.0,
+"predit": 32.9,
+"confiance": 24.33,
+"erreur_position_m": 2.8,
+"modele": "V100-2.0MW"
+},
+{
+"id": "941240327",
+"resolution": 0.2,
+"vrai": 47.0,
+"predit": 41.7,
+"confiance": 7.51,
+"erreur_position_m": 5.3,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240313",
+"resolution": 0.2,
+"vrai": 120.3,
+"predit": 120.0,
+"confiance": 7.48,
+"erreur_position_m": 4.1,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240470",
+"resolution": 0.2,
+"vrai": 121.0,
+"predit": 123.7,
+"confiance": 3.01,
+"erreur_position_m": 6.6,
+"modele": "V66-1.75MW"
+},
+{
+"id": "5373397077",
+"resolution": 0.2,
+"vrai": 42.0,
+"predit": 34.5,
+"confiance": 31.55,
+"erreur_position_m": 1.8,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397068",
+"resolution": 0.2,
+"vrai": 58.8,
+"predit": 65.9,
+"confiance": 28.5,
+"erreur_position_m": 4.5,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397067",
+"resolution": 0.2,
+"vrai": 72.8,
+"predit": 65.6,
+"confiance": 9.21,
+"erreur_position_m": 2.2,
+"modele": "E-82 E2"
+},
+{
+"id": "10726074225",
+"resolution": 0.2,
+"vrai": 108.2,
+"predit": 113.0,
+"confiance": 36.75,
+"erreur_position_m": 3.3,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074222",
+"resolution": 0.2,
+"vrai": 32.5,
+"predit": 33.8,
+"confiance": 33.49,
+"erreur_position_m": 2.5,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074221",
+"resolution": 0.2,
+"vrai": 63.8,
+"predit": 61.6,
+"confiance": 30.18,
+"erreur_position_m": 3.8,
+"modele": "V110-2.2MW"
+},
+{
+"id": "9429039185",
+"resolution": 0.2,
+"vrai": 117.8,
+"predit": 111.6,
+"confiance": 34.97,
+"erreur_position_m": 4.3,
+"modele": "V100-2.2MW"
+},
+{
+"id": "9429029187",
+"resolution": 0.2,
+"vrai": 113.6,
+"predit": 109.0,
+"confiance": 29.81,
+"erreur_position_m": 5.0,
+"modele": "V100-2.2MW"
+},
+{
+"id": "1968475700",
+"resolution": 0.2,
+"vrai": 112.3,
+"predit": 111.1,
+"confiance": 39.17,
+"erreur_position_m": 2.1,
+"modele": "V90-2.0MW"
+},
+{
+"id": "10726046367",
+"resolution": 0.2,
+"vrai": 47.7,
+"predit": 45.1,
+"confiance": 20.77,
+"erreur_position_m": 6.3,
+"modele": "V136-4.2MW"
+},
+{
+"id": "13327220796",
+"resolution": 0.2,
+"vrai": 316.1,
+"predit": 318.7,
+"confiance": 11.39,
+"erreur_position_m": 3.5,
+"modele": "N163/5.X"
+},
+{
+"id": "9598569471",
+"resolution": 0.2,
+"vrai": 16.3,
+"predit": 16.4,
+"confiance": 28.71,
+"erreur_position_m": 2.7,
+"modele": "V150-4.2MW"
+},
+{
+"id": "8789333728",
+"resolution": 0.2,
+"vrai": 128.7,
+"predit": 133.8,
+"confiance": 23.1,
+"erreur_position_m": 2.3,
+"modele": "SG132"
+},
+{
+"id": "8789333727",
+"resolution": 0.2,
+"vrai": 130.2,
+"predit": 129.6,
+"confiance": 18.35,
+"erreur_position_m": 3.6,
+"modele": "SG132"
+},
+{
+"id": "8789333726",
+"resolution": 0.2,
+"vrai": 128.2,
+"predit": 132.4,
+"confiance": 22.71,
+"erreur_position_m": 1.6,
+"modele": "SG132"
+},
+{
+"id": "7137937342",
+"resolution": 0.2,
+"vrai": 48.9,
+"predit": 47.7,
+"confiance": 25.79,
+"erreur_position_m": 5.6,
+"modele": ""
+},
+{
+"id": "7137937343",
+"resolution": 0.2,
+"vrai": 267.6,
+"predit": 264.8,
+"confiance": 28.45,
+"erreur_position_m": 10.4,
+"modele": ""
+},
+{
+"id": "11547038864",
+"resolution": 0.2,
+"vrai": 21.8,
+"predit": 22.5,
+"confiance": 11.91,
+"erreur_position_m": 5.7,
+"modele": "V117-3.6MW"
+},
+{
+"id": "4452027692",
+"resolution": 0.3,
+"vrai": 7.9,
+"predit": 6.5,
+"confiance": 27.17,
+"erreur_position_m": 2.4,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027693",
+"resolution": 0.3,
+"vrai": 18.1,
+"predit": 21.9,
+"confiance": 22.84,
+"erreur_position_m": 3.9,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027694",
+"resolution": 0.3,
+"vrai": 6.4,
+"predit": 4.9,
+"confiance": 25.91,
+"erreur_position_m": 3.8,
+"modele": "V100-2.0MW"
+},
+{
+"id": "5389703975",
+"resolution": 0.3,
+"vrai": 72.5,
+"predit": 74.6,
+"confiance": 28.67,
+"erreur_position_m": 4.3,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703980",
+"resolution": 0.3,
+"vrai": 81.0,
+"predit": 82.9,
+"confiance": 27.45,
+"erreur_position_m": 3.7,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703979",
+"resolution": 0.3,
+"vrai": 81.9,
+"predit": 79.3,
+"confiance": 11.2,
+"erreur_position_m": 5.2,
+"modele": "V90-2.0MW"
+},
+{
+"id": "1958525189",
+"resolution": 0.3,
+"vrai": 53.3,
+"predit": 52.4,
+"confiance": 27.66,
+"erreur_position_m": 1.1,
+"modele": "MM92"
+},
+{
+"id": "1958524959",
+"resolution": 0.3,
+"vrai": 64.3,
+"predit": 64.9,
+"confiance": 33.72,
+"erreur_position_m": 1.3,
+"modele": "MM92"
+},
+{
+"id": "5389703505",
+"resolution": 0.3,
+"vrai": 34.0,
+"predit": 32.7,
+"confiance": 24.26,
+"erreur_position_m": 2.8,
+"modele": "V100-2.0MW"
+},
+{
+"id": "941240327",
+"resolution": 0.3,
+"vrai": 47.0,
+"predit": 42.9,
+"confiance": 9.35,
+"erreur_position_m": 5.3,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240313",
+"resolution": 0.3,
+"vrai": 120.3,
+"predit": 119.8,
+"confiance": 7.4,
+"erreur_position_m": 4.3,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240470",
+"resolution": 0.3,
+"vrai": 121.0,
+"predit": 123.0,
+"confiance": 3.13,
+"erreur_position_m": 6.4,
+"modele": "V66-1.75MW"
+},
+{
+"id": "5373397077",
+"resolution": 0.3,
+"vrai": 42.0,
+"predit": 34.4,
+"confiance": 31.63,
+"erreur_position_m": 1.8,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397068",
+"resolution": 0.3,
+"vrai": 58.8,
+"predit": 66.6,
+"confiance": 28.73,
+"erreur_position_m": 4.6,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397067",
+"resolution": 0.3,
+"vrai": 72.8,
+"predit": 66.0,
+"confiance": 8.48,
+"erreur_position_m": 2.2,
+"modele": "E-82 E2"
+},
+{
+"id": "10726074225",
+"resolution": 0.3,
+"vrai": 108.2,
+"predit": 112.8,
+"confiance": 36.6,
+"erreur_position_m": 3.3,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074222",
+"resolution": 0.3,
+"vrai": 32.5,
+"predit": 33.7,
+"confiance": 33.29,
+"erreur_position_m": 2.6,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074221",
+"resolution": 0.3,
+"vrai": 63.8,
+"predit": 61.7,
+"confiance": 30.72,
+"erreur_position_m": 3.8,
+"modele": "V110-2.2MW"
+},
+{
+"id": "9429039185",
+"resolution": 0.3,
+"vrai": 117.8,
+"predit": 111.4,
+"confiance": 34.22,
+"erreur_position_m": 4.4,
+"modele": "V100-2.2MW"
+},
+{
+"id": "9429029187",
+"resolution": 0.3,
+"vrai": 113.6,
+"predit": 108.9,
+"confiance": 29.74,
+"erreur_position_m": 4.9,
+"modele": "V100-2.2MW"
+},
+{
+"id": "1968475700",
+"resolution": 0.3,
+"vrai": 112.3,
+"predit": 111.1,
+"confiance": 39.22,
+"erreur_position_m": 2.1,
+"modele": "V90-2.0MW"
+},
+{
+"id": "10726046367",
+"resolution": 0.3,
+"vrai": 47.7,
+"predit": 45.2,
+"confiance": 20.63,
+"erreur_position_m": 6.2,
+"modele": "V136-4.2MW"
+},
+{
+"id": "13327220796",
+"resolution": 0.3,
+"vrai": 316.1,
+"predit": 318.7,
+"confiance": 14.94,
+"erreur_position_m": 3.3,
+"modele": "N163/5.X"
+},
+{
+"id": "9598569471",
+"resolution": 0.3,
+"vrai": 16.3,
+"predit": 16.4,
+"confiance": 29.56,
+"erreur_position_m": 2.6,
+"modele": "V150-4.2MW"
+},
+{
+"id": "8789333728",
+"resolution": 0.3,
+"vrai": 128.7,
+"predit": 133.6,
+"confiance": 23.14,
+"erreur_position_m": 2.0,
+"modele": "SG132"
+},
+{
+"id": "8789333727",
+"resolution": 0.3,
+"vrai": 130.2,
+"predit": 129.7,
+"confiance": 19.3,
+"erreur_position_m": 3.6,
+"modele": "SG132"
+},
+{
+"id": "8789333726",
+"resolution": 0.3,
+"vrai": 128.2,
+"predit": 132.4,
+"confiance": 22.26,
+"erreur_position_m": 1.6,
+"modele": "SG132"
+},
+{
+"id": "7137937342",
+"resolution": 0.3,
+"vrai": 48.9,
+"predit": 47.7,
+"confiance": 25.92,
+"erreur_position_m": 5.6,
+"modele": ""
+},
+{
+"id": "7137937343",
+"resolution": 0.3,
+"vrai": 267.6,
+"predit": 265.0,
+"confiance": 28.87,
+"erreur_position_m": 10.3,
+"modele": ""
+},
+{
+"id": "11547038864",
+"resolution": 0.3,
+"vrai": 21.8,
+"predit": 22.2,
+"confiance": 11.87,
+"erreur_position_m": 5.6,
+"modele": "V117-3.6MW"
+},
+{
+"id": "4452027692",
+"resolution": 0.5,
+"vrai": 7.9,
+"predit": 6.5,
+"confiance": 26.67,
+"erreur_position_m": 2.4,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027693",
+"resolution": 0.5,
+"vrai": 18.1,
+"predit": 22.0,
+"confiance": 22.63,
+"erreur_position_m": 3.7,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027694",
+"resolution": 0.5,
+"vrai": 6.4,
+"predit": 4.8,
+"confiance": 25.84,
+"erreur_position_m": 3.8,
+"modele": "V100-2.0MW"
+},
+{
+"id": "5389703975",
+"resolution": 0.5,
+"vrai": 72.5,
+"predit": 74.7,
+"confiance": 28.62,
+"erreur_position_m": 4.3,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703980",
+"resolution": 0.5,
+"vrai": 81.0,
+"predit": 82.9,
+"confiance": 26.96,
+"erreur_position_m": 3.7,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703979",
+"resolution": 0.5,
+"vrai": 81.9,
+"predit": 79.3,
+"confiance": 9.95,
+"erreur_position_m": 5.2,
+"modele": "V90-2.0MW"
+},
+{
+"id": "1958525189",
+"resolution": 0.5,
+"vrai": 53.3,
+"predit": 52.3,
+"confiance": 27.72,
+"erreur_position_m": 1.0,
+"modele": "MM92"
+},
+{
+"id": "1958524959",
+"resolution": 0.5,
+"vrai": 64.3,
+"predit": 64.7,
+"confiance": 32.89,
+"erreur_position_m": 1.0,
+"modele": "MM92"
+},
+{
+"id": "5389703505",
+"resolution": 0.5,
+"vrai": 34.0,
+"predit": 32.5,
+"confiance": 24.44,
+"erreur_position_m": 2.8,
+"modele": "V100-2.0MW"
+},
+{
+"id": "941240327",
+"resolution": 0.5,
+"vrai": 47.0,
+"predit": 44.2,
+"confiance": 10.72,
+"erreur_position_m": 5.2,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240313",
+"resolution": 0.5,
+"vrai": 120.3,
+"predit": 120.2,
+"confiance": 6.32,
+"erreur_position_m": 4.4,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240470",
+"resolution": 0.5,
+"vrai": 121.0,
+"predit": 124.5,
+"confiance": 2.18,
+"erreur_position_m": 6.2,
+"modele": "V66-1.75MW"
+},
+{
+"id": "5373397077",
+"resolution": 0.5,
+"vrai": 42.0,
+"predit": 34.4,
+"confiance": 31.62,
+"erreur_position_m": 1.8,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397068",
+"resolution": 0.5,
+"vrai": 58.8,
+"predit": 67.1,
+"confiance": 29.16,
+"erreur_position_m": 4.7,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397067",
+"resolution": 0.5,
+"vrai": 72.8,
+"predit": 67.0,
+"confiance": 6.36,
+"erreur_position_m": 2.4,
+"modele": "E-82 E2"
+},
+{
+"id": "10726074225",
+"resolution": 0.5,
+"vrai": 108.2,
+"predit": 112.5,
+"confiance": 36.16,
+"erreur_position_m": 3.5,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074222",
+"resolution": 0.5,
+"vrai": 32.5,
+"predit": 33.8,
+"confiance": 33.39,
+"erreur_position_m": 2.7,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074221",
+"resolution": 0.5,
+"vrai": 63.8,
+"predit": 61.7,
+"confiance": 31.1,
+"erreur_position_m": 3.9,
+"modele": "V110-2.2MW"
+},
+{
+"id": "9429039185",
+"resolution": 0.5,
+"vrai": 117.8,
+"predit": 111.4,
+"confiance": 33.14,
+"erreur_position_m": 4.5,
+"modele": "V100-2.2MW"
+},
+{
+"id": "9429029187",
+"resolution": 0.5,
+"vrai": 113.6,
+"predit": 108.6,
+"confiance": 29.17,
+"erreur_position_m": 4.8,
+"modele": "V100-2.2MW"
+},
+{
+"id": "1968475700",
+"resolution": 0.5,
+"vrai": 112.3,
+"predit": 111.2,
+"confiance": 39.24,
+"erreur_position_m": 2.1,
+"modele": "V90-2.0MW"
+},
+{
+"id": "10726046367",
+"resolution": 0.5,
+"vrai": 47.7,
+"predit": 45.6,
+"confiance": 20.86,
+"erreur_position_m": 6.1,
+"modele": "V136-4.2MW"
+},
+{
+"id": "13327220796",
+"resolution": 0.5,
+"vrai": 316.1,
+"predit": 318.2,
+"confiance": 18.97,
+"erreur_position_m": 3.1,
+"modele": "N163/5.X"
+},
+{
+"id": "9598569471",
+"resolution": 0.5,
+"vrai": 16.3,
+"predit": 16.4,
+"confiance": 30.11,
+"erreur_position_m": 2.6,
+"modele": "V150-4.2MW"
+},
+{
+"id": "8789333728",
+"resolution": 0.5,
+"vrai": 128.7,
+"predit": 133.3,
+"confiance": 22.6,
+"erreur_position_m": 1.6,
+"modele": "SG132"
+},
+{
+"id": "8789333727",
+"resolution": 0.5,
+"vrai": 130.2,
+"predit": 129.7,
+"confiance": 20.1,
+"erreur_position_m": 3.6,
+"modele": "SG132"
+},
+{
+"id": "8789333726",
+"resolution": 0.5,
+"vrai": 128.2,
+"predit": 132.4,
+"confiance": 21.48,
+"erreur_position_m": 1.6,
+"modele": "SG132"
+},
+{
+"id": "7137937342",
+"resolution": 0.5,
+"vrai": 48.9,
+"predit": 47.8,
+"confiance": 26.02,
+"erreur_position_m": 5.6,
+"modele": ""
+},
+{
+"id": "7137937343",
+"resolution": 0.5,
+"vrai": 267.6,
+"predit": 265.2,
+"confiance": 28.83,
+"erreur_position_m": 10.1,
+"modele": ""
+},
+{
+"id": "11547038864",
+"resolution": 0.5,
+"vrai": 21.8,
+"predit": 22.2,
+"confiance": 11.45,
+"erreur_position_m": 5.6,
+"modele": "V117-3.6MW"
+},
+{
+"id": "4452027692",
+"resolution": 1.0,
+"vrai": 7.9,
+"predit": 6.2,
+"confiance": 24.61,
+"erreur_position_m": 2.4,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027693",
+"resolution": 1.0,
+"vrai": 18.1,
+"predit": 21.9,
+"confiance": 22.37,
+"erreur_position_m": 3.6,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027694",
+"resolution": 1.0,
+"vrai": 6.4,
+"predit": 4.2,
+"confiance": 25.58,
+"erreur_position_m": 3.5,
+"modele": "V100-2.0MW"
+},
+{
+"id": "5389703975",
+"resolution": 1.0,
+"vrai": 72.5,
+"predit": 75.4,
+"confiance": 26.99,
+"erreur_position_m": 4.2,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703980",
+"resolution": 1.0,
+"vrai": 81.0,
+"predit": 83.4,
+"confiance": 23.36,
+"erreur_position_m": 3.1,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703979",
+"resolution": 1.0,
+"vrai": 81.9,
+"predit": 78.7,
+"confiance": 5.24,
+"erreur_position_m": 5.4,
+"modele": "V90-2.0MW"
+},
+{
+"id": "1958525189",
+"resolution": 1.0,
+"vrai": 53.3,
+"predit": 52.6,
+"confiance": 26.33,
+"erreur_position_m": 1.2,
+"modele": "MM92"
+},
+{
+"id": "1958524959",
+"resolution": 1.0,
+"vrai": 64.3,
+"predit": 63.6,
+"confiance": 31.92,
+"erreur_position_m": 0.4,
+"modele": "MM92"
+},
+{
+"id": "5389703505",
+"resolution": 1.0,
+"vrai": 34.0,
+"predit": 31.4,
+"confiance": 24.54,
+"erreur_position_m": 3.1,
+"modele": "V100-2.0MW"
+},
+{
+"id": "941240327",
+"resolution": 1.0,
+"vrai": 47.0,
+"predit": 45.8,
+"confiance": 11.38,
+"erreur_position_m": 4.7,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240313",
+"resolution": 1.0,
+"vrai": 120.3,
+"predit": 119.3,
+"confiance": 4.05,
+"erreur_position_m": 4.2,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240470",
+"resolution": 1.0,
+"vrai": 121.0,
+"predit": 152.6,
+"confiance": 0.34,
+"erreur_position_m": 6.3,
+"modele": "V66-1.75MW"
+},
+{
+"id": "5373397077",
+"resolution": 1.0,
+"vrai": 42.0,
+"predit": 34.6,
+"confiance": 31.12,
+"erreur_position_m": 1.5,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397068",
+"resolution": 1.0,
+"vrai": 58.8,
+"predit": 68.0,
+"confiance": 29.29,
+"erreur_position_m": 4.9,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397067",
+"resolution": 1.0,
+"vrai": 72.8,
+"predit": 226.1,
+"confiance": 2.04,
+"erreur_position_m": 2.7,
+"modele": "E-82 E2"
+},
+{
+"id": "10726074225",
+"resolution": 1.0,
+"vrai": 108.2,
+"predit": 112.1,
+"confiance": 35.77,
+"erreur_position_m": 2.7,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074222",
+"resolution": 1.0,
+"vrai": 32.5,
+"predit": 33.2,
+"confiance": 34.3,
+"erreur_position_m": 3.0,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074221",
+"resolution": 1.0,
+"vrai": 63.8,
+"predit": 61.5,
+"confiance": 32.11,
+"erreur_position_m": 4.2,
+"modele": "V110-2.2MW"
+},
+{
+"id": "9429039185",
+"resolution": 1.0,
+"vrai": 117.8,
+"predit": 111.2,
+"confiance": 32.14,
+"erreur_position_m": 4.6,
+"modele": "V100-2.2MW"
+},
+{
+"id": "9429029187",
+"resolution": 1.0,
+"vrai": 113.6,
+"predit": 107.7,
+"confiance": 27.77,
+"erreur_position_m": 4.9,
+"modele": "V100-2.2MW"
+},
+{
+"id": "1968475700",
+"resolution": 1.0,
+"vrai": 112.3,
+"predit": 111.0,
+"confiance": 38.61,
+"erreur_position_m": 2.2,
+"modele": "V90-2.0MW"
+},
+{
+"id": "10726046367",
+"resolution": 1.0,
+"vrai": 47.7,
+"predit": 47.3,
+"confiance": 20.8,
+"erreur_position_m": 5.6,
+"modele": "V136-4.2MW"
+},
+{
+"id": "13327220796",
+"resolution": 1.0,
+"vrai": 316.1,
+"predit": 317.8,
+"confiance": 22.77,
+"erreur_position_m": 2.4,
+"modele": "N163/5.X"
+},
+{
+"id": "9598569471",
+"resolution": 1.0,
+"vrai": 16.3,
+"predit": 16.5,
+"confiance": 31.22,
+"erreur_position_m": 2.4,
+"modele": "V150-4.2MW"
+},
+{
+"id": "8789333728",
+"resolution": 1.0,
+"vrai": 128.7,
+"predit": 133.0,
+"confiance": 22.39,
+"erreur_position_m": 1.0,
+"modele": "SG132"
+},
+{
+"id": "8789333727",
+"resolution": 1.0,
+"vrai": 130.2,
+"predit": 130.2,
+"confiance": 18.72,
+"erreur_position_m": 4.1,
+"modele": "SG132"
+},
+{
+"id": "8789333726",
+"resolution": 1.0,
+"vrai": 128.2,
+"predit": 131.4,
+"confiance": 19.31,
+"erreur_position_m": 1.7,
+"modele": "SG132"
+},
+{
+"id": "7137937342",
+"resolution": 1.0,
+"vrai": 48.9,
+"predit": 48.3,
+"confiance": 25.1,
+"erreur_position_m": 5.5,
+"modele": ""
+},
+{
+"id": "7137937343",
+"resolution": 1.0,
+"vrai": 267.6,
+"predit": 265.9,
+"confiance": 28.01,
+"erreur_position_m": 10.2,
+"modele": ""
+},
+{
+"id": "11547038864",
+"resolution": 1.0,
+"vrai": 21.8,
+"predit": 23.2,
+"confiance": 11.01,
+"erreur_position_m": 5.7,
+"modele": "V117-3.6MW"
+},
+{
+"id": "4452027692",
+"resolution": 1.5,
+"vrai": 7.9,
+"predit": 6.0,
+"confiance": 22.03,
+"erreur_position_m": 2.6,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027693",
+"resolution": 1.5,
+"vrai": 18.1,
+"predit": 21.5,
+"confiance": 17.52,
+"erreur_position_m": 3.4,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027694",
+"resolution": 1.5,
+"vrai": 6.4,
+"predit": 3.6,
+"confiance": 23.53,
+"erreur_position_m": 3.3,
+"modele": "V100-2.0MW"
+},
+{
+"id": "5389703975",
+"resolution": 1.5,
+"vrai": 72.5,
+"predit": 75.2,
+"confiance": 25.81,
+"erreur_position_m": 3.5,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703980",
+"resolution": 1.5,
+"vrai": 81.0,
+"predit": 84.0,
+"confiance": 19.41,
+"erreur_position_m": 3.0,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703979",
+"resolution": 1.5,
+"vrai": 81.9,
+"predit": 71.6,
+"confiance": 2.86,
+"erreur_position_m": 5.0,
+"modele": "V90-2.0MW"
+},
+{
+"id": "1958525189",
+"resolution": 1.5,
+"vrai": 53.3,
+"predit": 53.9,
+"confiance": 21.96,
+"erreur_position_m": 1.6,
+"modele": "MM92"
+},
+{
+"id": "1958524959",
+"resolution": 1.5,
+"vrai": 64.3,
+"predit": 63.8,
+"confiance": 29.89,
+"erreur_position_m": 1.0,
+"modele": "MM92"
+},
+{
+"id": "5389703505",
+"resolution": 1.5,
+"vrai": 34.0,
+"predit": 29.4,
+"confiance": 24.32,
+"erreur_position_m": 3.4,
+"modele": "V100-2.0MW"
+},
+{
+"id": "941240327",
+"resolution": 1.5,
+"vrai": 47.0,
+"predit": 47.5,
+"confiance": 13.95,
+"erreur_position_m": 4.7,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240313",
+"resolution": 1.5,
+"vrai": 120.3,
+"predit": 117.4,
+"confiance": 3.84,
+"erreur_position_m": 4.4,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240470",
+"resolution": 1.5,
+"vrai": 121.0,
+"predit": 178.1,
+"confiance": 0.29,
+"erreur_position_m": 6.9,
+"modele": "V66-1.75MW"
+},
+{
+"id": "5373397077",
+"resolution": 1.5,
+"vrai": 42.0,
+"predit": 34.9,
+"confiance": 28.54,
+"erreur_position_m": 1.5,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397068",
+"resolution": 1.5,
+"vrai": 58.8,
+"predit": 68.6,
+"confiance": 28.35,
+"erreur_position_m": 5.1,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397067",
+"resolution": 1.5,
+"vrai": 72.8,
+"predit": 234.7,
+"confiance": 8.41,
+"erreur_position_m": 2.5,
+"modele": "E-82 E2"
+},
+{
+"id": "10726074225",
+"resolution": 1.5,
+"vrai": 108.2,
+"predit": 112.4,
+"confiance": 31.43,
+"erreur_position_m": 2.7,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074222",
+"resolution": 1.5,
+"vrai": 32.5,
+"predit": 33.5,
+"confiance": 33.58,
+"erreur_position_m": 3.3,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074221",
+"resolution": 1.5,
+"vrai": 63.8,
+"predit": 61.9,
+"confiance": 29.3,
+"erreur_position_m": 4.3,
+"modele": "V110-2.2MW"
+},
+{
+"id": "9429039185",
+"resolution": 1.5,
+"vrai": 117.8,
+"predit": 110.1,
+"confiance": 29.99,
+"erreur_position_m": 4.7,
+"modele": "V100-2.2MW"
+},
+{
+"id": "9429029187",
+"resolution": 1.5,
+"vrai": 113.6,
+"predit": 106.9,
+"confiance": 24.33,
+"erreur_position_m": 5.1,
+"modele": "V100-2.2MW"
+},
+{
+"id": "1968475700",
+"resolution": 1.5,
+"vrai": 112.3,
+"predit": 110.2,
+"confiance": 36.3,
+"erreur_position_m": 2.9,
+"modele": "V90-2.0MW"
+},
+{
+"id": "10726046367",
+"resolution": 1.5,
+"vrai": 47.7,
+"predit": 47.9,
+"confiance": 17.3,
+"erreur_position_m": 5.7,
+"modele": "V136-4.2MW"
+},
+{
+"id": "13327220796",
+"resolution": 1.5,
+"vrai": 316.1,
+"predit": 317.3,
+"confiance": 24.58,
+"erreur_position_m": 3.5,
+"modele": "N163/5.X"
+},
+{
+"id": "9598569471",
+"resolution": 1.5,
+"vrai": 16.3,
+"predit": 16.1,
+"confiance": 30.86,
+"erreur_position_m": 2.8,
+"modele": "V150-4.2MW"
+},
+{
+"id": "8789333728",
+"resolution": 1.5,
+"vrai": 128.7,
+"predit": 132.3,
+"confiance": 19.3,
+"erreur_position_m": 1.4,
+"modele": "SG132"
+},
+{
+"id": "8789333727",
+"resolution": 1.5,
+"vrai": 130.2,
+"predit": 130.8,
+"confiance": 16.75,
+"erreur_position_m": 4.2,
+"modele": "SG132"
+},
+{
+"id": "8789333726",
+"resolution": 1.5,
+"vrai": 128.2,
+"predit": 132.5,
+"confiance": 19.27,
+"erreur_position_m": 1.4,
+"modele": "SG132"
+},
+{
+"id": "7137937342",
+"resolution": 1.5,
+"vrai": 48.9,
+"predit": 48.1,
+"confiance": 23.49,
+"erreur_position_m": 5.7,
+"modele": ""
+},
+{
+"id": "7137937343",
+"resolution": 1.5,
+"vrai": 267.6,
+"predit": 265.5,
+"confiance": 27.18,
+"erreur_position_m": 10.1,
+"modele": ""
+},
+{
+"id": "11547038864",
+"resolution": 1.5,
+"vrai": 21.8,
+"predit": 29.2,
+"confiance": 7.46,
+"erreur_position_m": 5.7,
+"modele": "V117-3.6MW"
+},
+{
+"id": "4452027692",
+"resolution": 2.0,
+"vrai": 7.9,
+"predit": 6.3,
+"confiance": 17.8,
+"erreur_position_m": 3.3,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027693",
+"resolution": 2.0,
+"vrai": 18.1,
+"predit": 20.0,
+"confiance": 14.73,
+"erreur_position_m": 4.1,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027694",
+"resolution": 2.0,
+"vrai": 6.4,
+"predit": 4.2,
+"confiance": 21.81,
+"erreur_position_m": 3.2,
+"modele": "V100-2.0MW"
+},
+{
+"id": "5389703975",
+"resolution": 2.0,
+"vrai": 72.5,
+"predit": 75.4,
+"confiance": 24.76,
+"erreur_position_m": 3.3,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703980",
+"resolution": 2.0,
+"vrai": 81.0,
+"predit": 83.8,
+"confiance": 16.32,
+"erreur_position_m": 3.7,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703979",
+"resolution": 2.0,
+"vrai": 81.9,
+"predit": 19.5,
+"confiance": 0.93,
+"erreur_position_m": 6.0,
+"modele": "V90-2.0MW"
+},
+{
+"id": "1958525189",
+"resolution": 2.0,
+"vrai": 53.3,
+"predit": 55.9,
+"confiance": 16.17,
+"erreur_position_m": 3.2,
+"modele": "MM92"
+},
+{
+"id": "1958524959",
+"resolution": 2.0,
+"vrai": 64.3,
+"predit": 62.9,
+"confiance": 26.81,
+"erreur_position_m": 0.8,
+"modele": "MM92"
+},
+{
+"id": "5389703505",
+"resolution": 2.0,
+"vrai": 34.0,
+"predit": 30.4,
+"confiance": 22.92,
+"erreur_position_m": 2.9,
+"modele": "V100-2.0MW"
+},
+{
+"id": "941240327",
+"resolution": 2.0,
+"vrai": 47.0,
+"predit": 47.7,
+"confiance": 12.03,
+"erreur_position_m": 5.1,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240313",
+"resolution": 2.0,
+"vrai": 120.3,
+"predit": 128.6,
+"confiance": 0.67,
+"erreur_position_m": 5.9,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240470",
+"resolution": 2.0,
+"vrai": 121.0,
+"predit": 297.2,
+"confiance": 1.3,
+"erreur_position_m": 8.1,
+"modele": "V66-1.75MW"
+},
+{
+"id": "5373397077",
+"resolution": 2.0,
+"vrai": 42.0,
+"predit": 34.9,
+"confiance": 25.13,
+"erreur_position_m": 0.9,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397068",
+"resolution": 2.0,
+"vrai": 58.8,
+"predit": 71.6,
+"confiance": 23.54,
+"erreur_position_m": 6.4,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397067",
+"resolution": 2.0,
+"vrai": 72.8,
+"predit": 236.1,
+"confiance": 14.55,
+"erreur_position_m": 3.0,
+"modele": "E-82 E2"
+},
+{
+"id": "10726074225",
+"resolution": 2.0,
+"vrai": 108.2,
+"predit": 111.3,
+"confiance": 27.85,
+"erreur_position_m": 2.8,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074222",
+"resolution": 2.0,
+"vrai": 32.5,
+"predit": 31.9,
+"confiance": 29.47,
+"erreur_position_m": 3.4,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074221",
+"resolution": 2.0,
+"vrai": 63.8,
+"predit": 61.6,
+"confiance": 27.04,
+"erreur_position_m": 4.7,
+"modele": "V110-2.2MW"
+},
+{
+"id": "9429039185",
+"resolution": 2.0,
+"vrai": 117.8,
+"predit": 110.7,
+"confiance": 27.78,
+"erreur_position_m": 4.9,
+"modele": "V100-2.2MW"
+},
+{
+"id": "9429029187",
+"resolution": 2.0,
+"vrai": 113.6,
+"predit": 107.6,
+"confiance": 21.67,
+"erreur_position_m": 5.2,
+"modele": "V100-2.2MW"
+},
+{
+"id": "1968475700",
+"resolution": 2.0,
+"vrai": 112.3,
+"predit": 109.5,
+"confiance": 34.0,
+"erreur_position_m": 3.0,
+"modele": "V90-2.0MW"
+},
+{
+"id": "10726046367",
+"resolution": 2.0,
+"vrai": 47.7,
+"predit": 45.0,
+"confiance": 8.39,
+"erreur_position_m": 6.0,
+"modele": "V136-4.2MW"
+},
+{
+"id": "13327220796",
+"resolution": 2.0,
+"vrai": 316.1,
+"predit": 316.2,
+"confiance": 27.5,
+"erreur_position_m": 2.5,
+"modele": "N163/5.X"
+},
+{
+"id": "9598569471",
+"resolution": 2.0,
+"vrai": 16.3,
+"predit": 16.1,
+"confiance": 27.17,
+"erreur_position_m": 2.9,
+"modele": "V150-4.2MW"
+},
+{
+"id": "8789333728",
+"resolution": 2.0,
+"vrai": 128.7,
+"predit": 132.5,
+"confiance": 16.0,
+"erreur_position_m": 1.2,
+"modele": "SG132"
+},
+{
+"id": "8789333727",
+"resolution": 2.0,
+"vrai": 130.2,
+"predit": 131.3,
+"confiance": 16.97,
+"erreur_position_m": 4.8,
+"modele": "SG132"
+},
+{
+"id": "8789333726",
+"resolution": 2.0,
+"vrai": 128.2,
+"predit": 131.0,
+"confiance": 17.18,
+"erreur_position_m": 1.1,
+"modele": "SG132"
+},
+{
+"id": "7137937342",
+"resolution": 2.0,
+"vrai": 48.9,
+"predit": 50.0,
+"confiance": 17.67,
+"erreur_position_m": 6.1,
+"modele": ""
+},
+{
+"id": "7137937343",
+"resolution": 2.0,
+"vrai": 267.6,
+"predit": 264.6,
+"confiance": 27.78,
+"erreur_position_m": 9.6,
+"modele": ""
+},
+{
+"id": "11547038864",
+"resolution": 2.0,
+"vrai": 21.8,
+"predit": 38.2,
+"confiance": 7.03,
+"erreur_position_m": 5.8,
+"modele": "V117-3.6MW"
+},
+{
+"id": "4452027692",
+"resolution": 3.0,
+"vrai": 7.9,
+"predit": 4.0,
+"confiance": 13.94,
+"erreur_position_m": 3.4,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027693",
+"resolution": 3.0,
+"vrai": 18.1,
+"predit": 19.6,
+"confiance": 7.83,
+"erreur_position_m": 5.1,
+"modele": "V100-2.0MW"
+},
+{
+"id": "4452027694",
+"resolution": 3.0,
+"vrai": 6.4,
+"predit": 346.6,
+"confiance": 8.73,
+"erreur_position_m": 2.6,
+"modele": "V100-2.0MW"
+},
+{
+"id": "5389703975",
+"resolution": 3.0,
+"vrai": 72.5,
+"predit": 76.3,
+"confiance": 14.1,
+"erreur_position_m": 3.2,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703980",
+"resolution": 3.0,
+"vrai": 81.0,
+"predit": 86.0,
+"confiance": 8.89,
+"erreur_position_m": 6.6,
+"modele": "V90-2.0MW"
+},
+{
+"id": "5389703979",
+"resolution": 3.0,
+"vrai": 81.9,
+"predit": 223.1,
+"confiance": 0.27,
+"erreur_position_m": 7.3,
+"modele": "V90-2.0MW"
+},
+{
+"id": "1958525189",
+"resolution": 3.0,
+"vrai": 53.3,
+"predit": 55.1,
+"confiance": 3.25,
+"erreur_position_m": 4.9,
+"modele": "MM92"
+},
+{
+"id": "1958524959",
+"resolution": 3.0,
+"vrai": 64.3,
+"predit": 65.6,
+"confiance": 10.97,
+"erreur_position_m": 0.9,
+"modele": "MM92"
+},
+{
+"id": "5389703505",
+"resolution": 3.0,
+"vrai": 34.0,
+"predit": 25.6,
+"confiance": 14.7,
+"erreur_position_m": 3.3,
+"modele": "V100-2.0MW"
+},
+{
+"id": "941240327",
+"resolution": 3.0,
+"vrai": 47.0,
+"predit": 49.5,
+"confiance": 2.89,
+"erreur_position_m": 5.7,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240313",
+"resolution": 3.0,
+"vrai": 120.3,
+"predit": 209.9,
+"confiance": 0.42,
+"erreur_position_m": 5.6,
+"modele": "V66-1.75MW"
+},
+{
+"id": "941240470",
+"resolution": 3.0,
+"vrai": 121.0,
+"predit": 236.5,
+"confiance": 0.31,
+"erreur_position_m": 6.3,
+"modele": "V66-1.75MW"
+},
+{
+"id": "5373397077",
+"resolution": 3.0,
+"vrai": 42.0,
+"predit": 36.5,
+"confiance": 17.56,
+"erreur_position_m": 1.0,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397068",
+"resolution": 3.0,
+"vrai": 58.8,
+"predit": 78.5,
+"confiance": 14.04,
+"erreur_position_m": 9.0,
+"modele": "E-82 E2"
+},
+{
+"id": "5373397067",
+"resolution": 3.0,
+"vrai": 72.8,
+"predit": 233.2,
+"confiance": 11.82,
+"erreur_position_m": 3.4,
+"modele": "E-82 E2"
+},
+{
+"id": "10726074225",
+"resolution": 3.0,
+"vrai": 108.2,
+"predit": 111.9,
+"confiance": 17.19,
+"erreur_position_m": 2.8,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074222",
+"resolution": 3.0,
+"vrai": 32.5,
+"predit": 33.8,
+"confiance": 20.15,
+"erreur_position_m": 4.8,
+"modele": "V110-2.2MW"
+},
+{
+"id": "10726074221",
+"resolution": 3.0,
+"vrai": 63.8,
+"predit": 61.6,
+"confiance": 20.6,
+"erreur_position_m": 4.3,
+"modele": "V110-2.2MW"
+},
+{
+"id": "9429039185",
+"resolution": 3.0,
+"vrai": 117.8,
+"predit": 109.8,
+"confiance": 18.13,
+"erreur_position_m": 5.7,
+"modele": "V100-2.2MW"
+},
+{
+"id": "9429029187",
+"resolution": 3.0,
+"vrai": 113.6,
+"predit": 107.3,
+"confiance": 18.01,
+"erreur_position_m": 5.1,
+"modele": "V100-2.2MW"
+},
+{
+"id": "1968475700",
+"resolution": 3.0,
+"vrai": 112.3,
+"predit": 112.5,
+"confiance": 21.79,
+"erreur_position_m": 3.7,
+"modele": "V90-2.0MW"
+},
+{
+"id": "10726046367",
+"resolution": 3.0,
+"vrai": 47.7,
+"predit": 354.3,
+"confiance": 0.33,
+"erreur_position_m": 7.9,
+"modele": "V136-4.2MW"
+},
+{
+"id": "13327220796",
+"resolution": 3.0,
+"vrai": 316.1,
+"predit": 316.5,
+"confiance": 18.97,
+"erreur_position_m": 4.1,
+"modele": "N163/5.X"
+},
+{
+"id": "9598569471",
+"resolution": 3.0,
+"vrai": 16.3,
+"predit": 14.5,
+"confiance": 16.59,
+"erreur_position_m": 2.3,
+"modele": "V150-4.2MW"
+},
+{
+"id": "8789333728",
+"resolution": 3.0,
+"vrai": 128.7,
+"predit": 136.2,
+"confiance": 12.25,
+"erreur_position_m": 1.6,
+"modele": "SG132"
+},
+{
+"id": "8789333727",
+"resolution": 3.0,
+"vrai": 130.2,
+"predit": 130.9,
+"confiance": 24.66,
+"erreur_position_m": 5.6,
+"modele": "SG132"
+},
+{
+"id": "8789333726",
+"resolution": 3.0,
+"vrai": 128.2,
+"predit": 128.0,
+"confiance": 16.38,
+"erreur_position_m": 0.8,
+"modele": "SG132"
+},
+{
+"id": "7137937342",
+"resolution": 3.0,
+"vrai": 48.9,
+"predit": 56.2,
+"confiance": 6.18,
+"erreur_position_m": 7.1,
+"modele": ""
+},
+{
+"id": "7137937343",
+"resolution": 3.0,
+"vrai": 267.6,
+"predit": 264.3,
+"confiance": 23.24,
+"erreur_position_m": 9.4,
+"modele": ""
+},
+{
+"id": "11547038864",
+"resolution": 3.0,
+"vrai": 21.8,
+"predit": 34.5,
+"confiance": 2.25,
+"erreur_position_m": 8.0,
+"modele": "V117-3.6MW"
+}
+]

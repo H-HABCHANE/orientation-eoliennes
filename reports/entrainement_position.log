@@ -1,0 +1,8 @@
+50 perte 0.256 | validation erreur médiane 45.9 m, > 10 m : 98% | 169 s
+100 perte 0.179 | validation erreur médiane 164.9 m, > 10 m : 99% | 299 s
+150 perte 0.064 | validation erreur médiane 6.7 m, > 10 m : 24% | 426 s
+200 perte 0.055 | validation erreur médiane 5.7 m, > 10 m : 16% | 544 s
+250 perte 0.027 | validation erreur médiane 4.9 m, > 10 m : 15% | 662 s
+300 perte 0.021 | validation erreur médiane 5.1 m, > 10 m : 5% | 779 s
+350 perte 0.028 | validation erreur médiane 4.8 m, > 10 m : 6% | 896 s
+400 perte 0.025 | validation erreur médiane 4.0 m, > 10 m : 3% | 1012 s

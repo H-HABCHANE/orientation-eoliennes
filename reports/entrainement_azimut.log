@@ -1,0 +1,10 @@
+50 perte -0.685 | validation erreur médiane 22.8°, > 90° : 7% | 167 s
+100 perte -1.178 | validation erreur médiane 14.3°, > 90° : 7% | 294 s
+150 perte -1.428 | validation erreur médiane 6.2°, > 90° : 3% | 422 s
+200 perte -1.629 | validation erreur médiane 4.9°, > 90° : 3% | 538 s
+250 perte -1.635 | validation erreur médiane 5.5°, > 90° : 7% | 655 s
+300 perte -2.061 | validation erreur médiane 4.6°, > 90° : 2% | 773 s
+350 perte -2.194 | validation erreur médiane 3.5°, > 90° : 2% | 889 s
+400 perte -2.146 | validation erreur médiane 3.7°, > 90° : 1% | 1006 s
+450 perte -2.278 | validation erreur médiane 2.6°, > 90° : 1% | 1082 s
+500 perte -2.253 | validation erreur médiane 3.1°, > 90° : 1% | 1143 s

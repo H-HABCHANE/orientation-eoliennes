@@ -1,0 +1,8 @@
+50 perte -2.050 | validation erreur médiane 2.6°, > 90° : 3% | 66 s
+100 perte -2.034 | validation erreur médiane 6.1°, > 90° : 4% | 132 s
+150 perte -1.271 | validation erreur médiane 16.1°, > 90° : 11% | 199 s
+200 perte -2.156 | validation erreur médiane 4.0°, > 90° : 4% | 265 s
+250 perte -2.162 | validation erreur médiane 3.4°, > 90° : 1% | 331 s
+300 perte -2.263 | validation erreur médiane 3.1°, > 90° : 1% | 397 s
+350 perte -2.323 | validation erreur médiane 3.2°, > 90° : 2% | 471 s
+400 perte -2.339 | validation erreur médiane 3.0°, > 90° : 1% | 541 s

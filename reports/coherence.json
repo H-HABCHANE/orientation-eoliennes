@@ -1,0 +1,694 @@
+{
+"etiquettes_a_la_main": {
+"machines": 51,
+"mediane": 12.1,
+"plus_de_45": 5,
+"plus_de_90": 2
+},
+"predictions_sans_etiquette": {
+"machines": 104,
+"mediane": 12.7,
+"plus_de_45": 11,
+"plus_de_90": 9
+},
+"details": [
+{
+"id": "4206650262",
+"parc": "47",
+"predit": 86.5,
+"confiance": 32.19
+},
+{
+"id": "4206573630",
+"parc": "47",
+"predit": 86.8,
+"confiance": 25.62
+},
+{
+"id": "13774661418",
+"parc": "32",
+"predit": 54.2,
+"confiance": 0.39
+},
+{
+"id": "13774661419",
+"parc": "32",
+"predit": 242.4,
+"confiance": 0.05
+},
+{
+"id": "2052891466",
+"parc": "32",
+"predit": 65.3,
+"confiance": 6.3
+},
+{
+"id": "13774661420",
+"parc": "32",
+"predit": 58.6,
+"confiance": 1.37
+},
+{
+"id": "11546930141",
+"parc": "132",
+"predit": 102.4,
+"confiance": 36.82
+},
+{
+"id": "11546930138",
+"parc": "132",
+"predit": 109.4,
+"confiance": 31.1
+},
+{
+"id": "4206676138",
+"parc": "49",
+"predit": 94.1,
+"confiance": 14.19
+},
+{
+"id": "4206693294",
+"parc": "49",
+"predit": 84.8,
+"confiance": 25.84
+},
+{
+"id": "8760644201",
+"parc": "114",
+"predit": 131.1,
+"confiance": 34.45
+},
+{
+"id": "10728318913",
+"parc": "114",
+"predit": 85.3,
+"confiance": 24.98
+},
+{
+"id": "10728318914",
+"parc": "114",
+"predit": 81.1,
+"confiance": 29.28
+},
+{
+"id": "10728318911",
+"parc": "114",
+"predit": 74.3,
+"confiance": 33.92
+},
+{
+"id": "10728318912",
+"parc": "114",
+"predit": 90.2,
+"confiance": 35.78
+},
+{
+"id": "6783468684",
+"parc": "97",
+"predit": 195.9,
+"confiance": 36.81
+},
+{
+"id": "6783552185",
+"parc": "97",
+"predit": 208.5,
+"confiance": 30.1
+},
+{
+"id": "7138046100",
+"parc": "97",
+"predit": 178.7,
+"confiance": 24.28
+},
+{
+"id": "7138046101",
+"parc": "97",
+"predit": 182.5,
+"confiance": 35.69
+},
+{
+"id": "7138046096",
+"parc": "97",
+"predit": 200.7,
+"confiance": 18.78
+},
+{
+"id": "7138046102",
+"parc": "97",
+"predit": 161.8,
+"confiance": 22.47
+},
+{
+"id": "6783468676",
+"parc": "97",
+"predit": 70.5,
+"confiance": 26.56
+},
+{
+"id": "6783468679",
+"parc": "97",
+"predit": 191.4,
+"confiance": 37.53
+},
+{
+"id": "6783552191",
+"parc": "97",
+"predit": 220.7,
+"confiance": 21.27
+},
+{
+"id": "7137933373",
+"parc": "27",
+"predit": 66.3,
+"confiance": 23.34
+},
+{
+"id": "2052672237",
+"parc": "27",
+"predit": 63.2,
+"confiance": 39.33
+},
+{
+"id": "4600139032",
+"parc": "27",
+"predit": 55.9,
+"confiance": 34.84
+},
+{
+"id": "7137933374",
+"parc": "27",
+"predit": 60.8,
+"confiance": 34.16
+},
+{
+"id": "7137933375",
+"parc": "27",
+"predit": 57.9,
+"confiance": 32.16
+},
+{
+"id": "2052672246",
+"parc": "27",
+"predit": 60.6,
+"confiance": 39.14
+},
+{
+"id": "2052672221",
+"parc": "27",
+"predit": 65.3,
+"confiance": 34.95
+},
+{
+"id": "7137933376",
+"parc": "27",
+"predit": 88.7,
+"confiance": 35.01
+},
+{
+"id": "7137933372",
+"parc": "27",
+"predit": 60.8,
+"confiance": 13.68
+},
+{
+"id": "5373397049",
+"parc": "73",
+"predit": 4.0,
+"confiance": 12.85
+},
+{
+"id": "5373397041",
+"parc": "73",
+"predit": 9.3,
+"confiance": 23.18
+},
+{
+"id": "5373397048",
+"parc": "73",
+"predit": 32.5,
+"confiance": 15.36
+},
+{
+"id": "5373397043",
+"parc": "73",
+"predit": 20.4,
+"confiance": 9.31
+},
+{
+"id": "5373397045",
+"parc": "73",
+"predit": 33.0,
+"confiance": 15.02
+},
+{
+"id": "5373397051",
+"parc": "73",
+"predit": 35.8,
+"confiance": 17.99
+},
+{
+"id": "5373397050",
+"parc": "73",
+"predit": 10.2,
+"confiance": 28.63
+},
+{
+"id": "5373397042",
+"parc": "73",
+"predit": 19.4,
+"confiance": 4.08
+},
+{
+"id": "5373397044",
+"parc": "73",
+"predit": 27.4,
+"confiance": 19.06
+},
+{
+"id": "1947505217",
+"parc": "22",
+"predit": 60.3,
+"confiance": 16.85
+},
+{
+"id": "7194029356",
+"parc": "22",
+"predit": 41.8,
+"confiance": 25.15
+},
+{
+"id": "1947505282",
+"parc": "22",
+"predit": 58.2,
+"confiance": 25.55
+},
+{
+"id": "7194029353",
+"parc": "22",
+"predit": 59.9,
+"confiance": 16.37
+},
+{
+"id": "5389703520",
+"parc": "22",
+"predit": 56.4,
+"confiance": 24.28
+},
+{
+"id": "5389703922",
+"parc": "22",
+"predit": 65.0,
+"confiance": 12.79
+},
+{
+"id": "7194029357",
+"parc": "22",
+"predit": 75.7,
+"confiance": 29.32
+},
+{
+"id": "5389703519",
+"parc": "22",
+"predit": 46.8,
+"confiance": 23.39
+},
+{
+"id": "7194029365",
+"parc": "22",
+"predit": 72.6,
+"confiance": 19.11
+},
+{
+"id": "7596000636",
+"parc": "111",
+"predit": 84.8,
+"confiance": 20.53
+},
+{
+"id": "7596000637",
+"parc": "111",
+"predit": 51.3,
+"confiance": 22.0
+},
+{
+"id": "4919559100",
+"parc": "54",
+"predit": 37.1,
+"confiance": 31.14
+},
+{
+"id": "4919559099",
+"parc": "54",
+"predit": 56.7,
+"confiance": 35.21
+},
+{
+"id": "4934003562",
+"parc": "54",
+"predit": 46.4,
+"confiance": 26.54
+},
+{
+"id": "4919559102",
+"parc": "54",
+"predit": 309.7,
+"confiance": 25.42
+},
+{
+"id": "14324480626",
+"parc": "142",
+"predit": 134.8,
+"confiance": 0.04
+},
+{
+"id": "14493961072",
+"parc": "143",
+"predit": 285.2,
+"confiance": 0.0
+},
+{
+"id": "14493961073",
+"parc": "143",
+"predit": 126.9,
+"confiance": 0.03
+},
+{
+"id": "14493961071",
+"parc": "143",
+"predit": 6.8,
+"confiance": 0.02
+},
+{
+"id": "3805700765",
+"parc": "44",
+"predit": 345.8,
+"confiance": 22.63
+},
+{
+"id": "3805485440",
+"parc": "44",
+"predit": 330.5,
+"confiance": 29.9
+},
+{
+"id": "3805700774",
+"parc": "44",
+"predit": 322.2,
+"confiance": 25.92
+},
+{
+"id": "3810185151",
+"parc": "44",
+"predit": 344.1,
+"confiance": 16.05
+},
+{
+"id": "3805485403",
+"parc": "44",
+"predit": 309.5,
+"confiance": 11.13
+},
+{
+"id": "3805486062",
+"parc": "44",
+"predit": 298.6,
+"confiance": 22.12
+},
+{
+"id": "3805485997",
+"parc": "44",
+"predit": 331.5,
+"confiance": 31.34
+},
+{
+"id": "3805485982",
+"parc": "44",
+"predit": 327.7,
+"confiance": 9.41
+},
+{
+"id": "3805700878",
+"parc": "44",
+"predit": 342.3,
+"confiance": 23.76
+},
+{
+"id": "5389703944",
+"parc": "82",
+"predit": 56.5,
+"confiance": 8.76
+},
+{
+"id": "5389703943",
+"parc": "82",
+"predit": 90.3,
+"confiance": 22.12
+},
+{
+"id": "5389703942",
+"parc": "82",
+"predit": 94.3,
+"confiance": 19.75
+},
+{
+"id": "5389703935",
+"parc": "82",
+"predit": 81.9,
+"confiance": 17.58
+},
+{
+"id": "5389703936",
+"parc": "82",
+"predit": 75.1,
+"confiance": 12.14
+},
+{
+"id": "5389703937",
+"parc": "82",
+"predit": 75.1,
+"confiance": 14.26
+},
+{
+"id": "5389703934",
+"parc": "82",
+"predit": 69.4,
+"confiance": 8.54
+},
+{
+"id": "5389703939",
+"parc": "82",
+"predit": 97.7,
+"confiance": 14.69
+},
+{
+"id": "5389703938",
+"parc": "82",
+"predit": 60.9,
+"confiance": 30.32
+},
+{
+"id": "1556214399",
+"parc": "4",
+"predit": 97.2,
+"confiance": 26.2
+},
+{
+"id": "1556214384",
+"parc": "4",
+"predit": 106.5,
+"confiance": 26.53
+},
+{
+"id": "1556214303",
+"parc": "4",
+"predit": 107.0,
+"confiance": 21.72
+},
+{
+"id": "1556214318",
+"parc": "4",
+"predit": 98.6,
+"confiance": 12.88
+},
+{
+"id": "1556214424",
+"parc": "4",
+"predit": 107.2,
+"confiance": 27.11
+},
+{
+"id": "1556214420",
+"parc": "4",
+"predit": 113.2,
+"confiance": 29.84
+},
+{
+"id": "1556214362",
+"parc": "4",
+"predit": 88.4,
+"confiance": 23.49
+},
+{
+"id": "1556214330",
+"parc": "4",
+"predit": 85.4,
+"confiance": 23.0
+},
+{
+"id": "1556214349",
+"parc": "4",
+"predit": 94.3,
+"confiance": 22.71
+},
+{
+"id": "7595975909",
+"parc": "110",
+"predit": 2.3,
+"confiance": 27.82
+},
+{
+"id": "7595975910",
+"parc": "110",
+"predit": 149.0,
+"confiance": 33.02
+},
+{
+"id": "7595975908",
+"parc": "110",
+"predit": 218.7,
+"confiance": 26.75
+},
+{
+"id": "7595975907",
+"parc": "110",
+"predit": 316.9,
+"confiance": 27.08
+},
+{
+"id": "7595975905",
+"parc": "110",
+"predit": 320.8,
+"confiance": 26.05
+},
+{
+"id": "4897943430",
+"parc": "53",
+"predit": 48.0,
+"confiance": 30.96
+},
+{
+"id": "4898061644",
+"parc": "53",
+"predit": 25.1,
+"confiance": 22.14
+},
+{
+"id": "4897943428",
+"parc": "53",
+"predit": 45.6,
+"confiance": 13.48
+},
+{
+"id": "4898061642",
+"parc": "53",
+"predit": 28.7,
+"confiance": 28.71
+},
+{
+"id": "4898061643",
+"parc": "53",
+"predit": 38.8,
+"confiance": 28.56
+},
+{
+"id": "4898059876",
+"parc": "53",
+"predit": 29.5,
+"confiance": 26.03
+},
+{
+"id": "4897943427",
+"parc": "53",
+"predit": 41.0,
+"confiance": 31.77
+},
+{
+"id": "4898059875",
+"parc": "53",
+"predit": 33.0,
+"confiance": 26.73
+},
+{
+"id": "4898061646",
+"parc": "53",
+"predit": 93.6,
+"confiance": 22.95
+},
+{
+"id": "9166624055",
+"parc": "121",
+"predit": 254.0,
+"confiance": 21.69
+},
+{
+"id": "9166624062",
+"parc": "121",
+"predit": 271.7,
+"confiance": 28.48
+},
+{
+"id": "9166624061",
+"parc": "121",
+"predit": 256.4,
+"confiance": 19.79
+},
+{
+"id": "9166624053",
+"parc": "121",
+"predit": 291.7,
+"confiance": 29.5
+},
+{
+"id": "9166624060",
+"parc": "121",
+"predit": 256.2,
+"confiance": 13.39
+},
+{
+"id": "1912747230",
+"parc": "20",
+"predit": 118.2,
+"confiance": 13.41
+},
+{
+"id": "1912747221",
+"parc": "20",
+"predit": 123.3,
+"confiance": 13.85
+},
+{
+"id": "1912747216",
+"parc": "20",
+"predit": 100.3,
+"confiance": 8.76
+},
+{
+"id": "1912747220",
+"parc": "20",
+"predit": 112.8,
+"confiance": 11.8
+},
+{
+"id": "1912747227",
+"parc": "20",
+"predit": 102.1,
+"confiance": 19.24
+},
+{
+"id": "1912747223",
+"parc": "20",
+"predit": 117.3,
+"confiance": 11.34
+}
+]
+}
